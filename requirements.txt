@@ -1,0 +1,7 @@
+stim>=1.12
+pymatching>=2.2
+sinter>=1.12
+networkx>=3.0
+numpy
+scipy
+matplotlib

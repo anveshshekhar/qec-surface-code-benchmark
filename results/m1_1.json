@@ -1,0 +1,56 @@
+[
+  {
+    "state": "Bell",
+    "pauli": "XX",
+    "numpy": 1.0,
+    "stim": 1.0
+  },
+  {
+    "state": "Bell",
+    "pauli": "ZZ",
+    "numpy": 1.0,
+    "stim": 1.0
+  },
+  {
+    "state": "Bell",
+    "pauli": "ZI",
+    "numpy": -0.0,
+    "stim": 0.0
+  },
+  {
+    "state": "Bell",
+    "pauli": "YY",
+    "numpy": -1.0,
+    "stim": -1.0
+  },
+  {
+    "state": "GHZ",
+    "pauli": "ZZI",
+    "numpy": 1.0,
+    "stim": 1.0
+  },
+  {
+    "state": "GHZ",
+    "pauli": "IZZ",
+    "numpy": 1.0,
+    "stim": 1.0
+  },
+  {
+    "state": "GHZ",
+    "pauli": "XXX",
+    "numpy": 1.0,
+    "stim": 1.0
+  },
+  {
+    "state": "GHZ",
+    "pauli": "ZII",
+    "numpy": 0.0,
+    "stim": 0.0
+  },
+  {
+    "state": "GHZ",
+    "pauli": "XYY",
+    "numpy": -1.0,
+    "stim": -1.0
+  }
+]

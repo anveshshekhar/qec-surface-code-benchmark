@@ -1,0 +1,102 @@
+{
+  "exhaustive": {
+    "3": {
+      "patterns": 8,
+      "mismatches": 0
+    },
+    "5": {
+      "patterns": 32,
+      "mismatches": 0
+    },
+    "7": {
+      "patterns": 128,
+      "mismatches": 0
+    },
+    "9": {
+      "patterns": 512,
+      "mismatches": 0
+    }
+  },
+  "monte_carlo": [
+    {
+      "d": 3,
+      "p": 0.05,
+      "shots": 60000,
+      "custom_failures": 447,
+      "pymatching_failures": 447,
+      "outcome_disagreements": 0,
+      "majority_mismatches": 0,
+      "eps_custom": 0.00745,
+      "ci95": [
+        0.006792772197936512,
+        0.008170294115690473
+      ],
+      "eps_analytic": 0.007250000000000001,
+      "z_score": 0.5774530369042007
+    },
+    {
+      "d": 5,
+      "p": 0.05,
+      "shots": 100000,
+      "custom_failures": 140,
+      "pymatching_failures": 140,
+      "outcome_disagreements": 0,
+      "majority_mismatches": 0,
+      "eps_custom": 0.0014,
+      "ci95": [
+        0.0011866234317898564,
+        0.0016516821240779508
+      ],
+      "eps_analytic": 0.0011581250000000003,
+      "z_score": 2.2488728088435734
+    },
+    {
+      "d": 7,
+      "p": 0.05,
+      "shots": 100000,
+      "custom_failures": 29,
+      "pymatching_failures": 29,
+      "outcome_disagreements": 0,
+      "majority_mismatches": 0,
+      "eps_custom": 0.00029,
+      "ci95": [
+        0.00020193388507851623,
+        0.00041645694789922526
+      ],
+      "eps_analytic": 0.000193578125,
+      "z_score": 2.191742211699499
+    },
+    {
+      "d": 5,
+      "p": 0.1,
+      "shots": 60000,
+      "custom_failures": 535,
+      "pymatching_failures": 535,
+      "outcome_disagreements": 0,
+      "majority_mismatches": 0,
+      "eps_custom": 0.008916666666666666,
+      "ci95": [
+        0.008195281053116676,
+        0.009700930801213477
+      ],
+      "eps_analytic": 0.008560000000000002,
+      "z_score": 0.9483486874887648
+    },
+    {
+      "d": 7,
+      "p": 0.1,
+      "shots": 60000,
+      "custom_failures": 162,
+      "pymatching_failures": 162,
+      "outcome_disagreements": 0,
+      "majority_mismatches": 0,
+      "eps_custom": 0.0027,
+      "ci95": [
+        0.002315422215476604,
+        0.0031482522901912446
+      ],
+      "eps_analytic": 0.002728000000000001,
+      "z_score": -0.1314936136688016
+    }
+  ]
+}

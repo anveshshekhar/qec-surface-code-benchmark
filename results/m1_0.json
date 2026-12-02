@@ -1,0 +1,15 @@
+{
+  "shots": 200000,
+  "p": 0.05,
+  "bell_match": 1.0,
+  "bell_frac00": 0.50035,
+  "ghz_clean_parity": 1.0,
+  "ghz_noisy_parity_measured": 0.903595,
+  "ghz_noisy_parity_analytic": 0.9033333333333333,
+  "sigma": 0.0006607655492768302,
+  "reference_sample": [
+    0,
+    0,
+    0
+  ]
+}
